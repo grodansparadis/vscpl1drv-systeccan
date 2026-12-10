@@ -1,0 +1,14 @@
+LIBRARY fake-usbcan
+EXPORTS
+  UcanInitHardwareEx
+  UcanDeinitHardware
+  UcanInitCanEx2
+  UcanDeinitCanEx
+  UcanWriteCanMsgEx
+  UcanReadCanMsgEx
+  UcanGetStatus
+  UcanGetStatusEx
+  UcanResetCan
+  UcanResetCanEx
+  FakeGet
+  FakeSetStatus
