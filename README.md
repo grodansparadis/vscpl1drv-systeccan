@@ -70,7 +70,7 @@ build from a run page: `vscpl1drv-systeccan-windows-x64` and `-windows-x86`. Eac
 
 ## Documentation
 
-The [docs](docs/README.md) folder (a docsify site): overview, configuration,
+Read it at <https://grodansparadis.github.io/vscpl1drv-systeccan/>. The [docs](docs/README.md) folder (a docsify site): overview, configuration,
 how the driver works, the CANAL API, building and testing.
 
 ## License
