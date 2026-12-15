@@ -80,3 +80,10 @@ MIT, see [LICENSE](LICENSE). Changes are listed in
 TEC electronic; this driver is not made by SYS TEC electronic.
 
 Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB.
+
+## Manual as PDF
+
+The whole manual is available as a PDF:
+[vscpl1drv-systeccan.pdf](https://github.com/grodansparadis/vscpl1drv-systeccan/releases/download/docs-latest/vscpl1drv-systeccan.pdf) (latest, made from the docs on master).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [docs/tools/README.md](docs/tools/README.md).
