@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Docs: link to the documentation at the top of the README
 - vscp library b77097bc: VSCP event dates read from JSON and XML were one month late, and the legacy JSON key `vscpObId` is read
 - First version: a CANAL driver for SYS TEC USB-CANmodul interfaces
   (channels 0 and 1, both open at the same time, 10 kbit/s - 1 Mbit/s,
