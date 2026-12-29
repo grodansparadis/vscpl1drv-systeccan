@@ -1,6 +1,6 @@
 # Changes in vscpl1drv-systeccan
 
-## Unreleased
+## v26.12.10 - 2026-12-29
 
 - CI: a release workflow (release.yml): pushing a version tag (v + the version in version.h) builds the Windows driver, checks the files, publishes the GitHub release with this file's section as its notes and the files and a checksum file attached, and starts the PDF manual. The Windows build builds branches only; tags are built by the release
 - Docs: link to the documentation at the top of the README
