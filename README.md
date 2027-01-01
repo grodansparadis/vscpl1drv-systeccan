@@ -81,7 +81,7 @@ MIT, see [LICENSE](LICENSE). Changes are listed in
 [README_CHANGES.md](README_CHANGES.md). USB-CANmodul is a trademark of SYS
 TEC electronic; this driver is not made by SYS TEC electronic.
 
-Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB.
+Copyright (C) 2000-2027 Ake Hedman, Grodans Paradis AB.
 
 ## Manual as PDF
 
